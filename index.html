@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>A One Hair Salon | Premium Salon</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+:root{
+  --gold:#d4af37;
+  --dark:#0f0f0f;
+  --light:#f5f5f5;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Segoe UI',sans-serif;
+}
+
+body{
+  background:var(--dark);
+  color:#fff;
+}
+
+/* HEADER */
+header{
+  position:fixed;
+  top:0;
+  width:100%;
+  background:rgba(0,0,0,0.9);
+  padding:15px 40px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  z-index:1000;
+}
+
+header h1{
+  color:var(--gold);
+  letter-spacing:2px;
+}
+
+header a{
+  color:#fff;
+  text-decoration:none;
+  font-weight:bold;
+}
+
+/* HERO */
+.hero{
+  height:100vh;
+  background:
+    linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)),
+    url("https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9");
+  background-size:cover;
+  background-position:center;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  padding:20px;
+}
+
+.hero h2{
+  font-size:50px;
+  margin-bottom:15px;
+}
+
+.hero p{
+  font-size:20px;
+  margin-bottom:30px;
+  color:#ddd;
+}
+
+.hero a{
+  padding:15px 40px;
+  background:var(--gold);
+  color:#000;
+  font-size:18px;
+  text-decoration:none;
+  border-radius:50px;
+  font-weight:bold;
+}
+
+/* SECTION */
+section{
+  padding:80px 40px;
+  max-width:1200px;
+  margin:auto;
+}
+
+.title{
+  text-align:center;
+  margin-bottom:60px;
+}
+
+.title h3{
+  font-size:40px;
+  color:var(--gold);
+}
+
+/* ABOUT */
+.about p{
+  text-align:center;
+  font-size:18px;
+  line-height:1.9;
+  color:#ccc;
+}
+
+/* SERVICES */
+.services{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:30px;
+}
+
+.service{
+  background:#1a1a1a;
+  padding:40px 25px;
+  text-align:center;
+  border-radius:15px;
+  transition:0.3s;
+}
+
+.service:hover{
+  transform:translateY(-10px);
+  box-shadow:0 20px 40px rgba(212,175,55,0.3);
+}
+
+.service h4{
+  color:var(--gold);
+  font-size:24px;
+  margin-bottom:15px;
+}
+
+.service span{
+  font-size:22px;
+  font-weight:bold;
+}
+
+/* CONTACT */
+.contact{
+  background:#000;
+  text-align:center;
+  padding:80px 20px;
+}
+
+.contact p{
+  margin-bottom:15px;
+  font-size:18px;
+  color:#ddd;
+}
+
+/* STICKY CALL BUTTON */
+.call-btn{
+  position:fixed;
+  bottom:20px;
+  right:20px;
+  background:var(--gold);
+  color:#000;
+  padding:15px 25px;
+  border-radius:50px;
+  font-weight:bold;
+  text-decoration:none;
+  box-shadow:0 10px 30px rgba(0,0,0,0.5);
+  z-index:2000;
+}
+
+/* FOOTER */
+footer{
+  text-align:center;
+  padding:20px;
+  background:#000;
+  color:#777;
+}
+
+/* MOBILE */
+@media(max-width:600px){
+  .hero h2{font-size:34px;}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>A One</h1>
+  <a href="tel:+919974740589">📞 Call Now</a>
+</header>
+
+<div class="hero">
+  <div>
+    <h2>Luxury Hair & Beauty Salon</h2>
+    <p>Where Style Meets Perfection</p>
+    <a href="tel:+919974740589">Call Now</a>
+  </div>
+</div>
+
+<section class="about">
+  <div class="title">
+    <h3>About Us</h3>
+  </div>
+  <p>
+    A One Hair Salon is a premium destination for men’s and women’s grooming.
+    We provide stylish haircuts, professional facials and a luxury salon experience
+    in Ghatlodiya, Ahmedabad.
+  </p>
+</section>
+
+<section>
+  <div class="title">
+    <h3>Services & Prices</h3>
+  </div>
+
+  <div class="services">
+    <div class="service">
+      <h4>Men's Haircut</h4>
+      <span>₹150</span>
+    </div>
+
+    <div class="service">
+      <h4>Women's Haircut</h4>
+      <span>₹350</span>
+    </div>
+
+    <div class="service">
+      <h4>Facial</h4>
+      <span>₹800</span>
+    </div>
+  </div>
+</section>
+
+<section class="contact">
+  <div class="title">
+    <h3>Visit Us</h3>
+  </div>
+  <p>📍 Near Samarpan Tower, Ghatlodiya, Ahmedabad, Gujarat 380061</p>
+  <p>📞 +91 99747 40589</p>
+  <p>⏰ 8:15 AM – 9:30 PM</p>
+</section>
+
+<footer>
+  © 2026 A One Hair Salon | Premium Experience
+</footer>
+
+<a href="tel:+919974740589" class="call-btn">📞 Call Now</a>
+
+</body>
+</html>
